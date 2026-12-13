@@ -1,4 +1,4 @@
-public class Main {
+ public class Main {
 
     public static Student getTopStudent(Student[] arr) {
         if (arr == null || arr.length == 0) {
