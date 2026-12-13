@@ -23,8 +23,8 @@ public class Course {
     }
 
     public Student[] getStudents() {
-        return students;
-    }
+    return students.clone();
+}
 
     public void addStudent(Student s, int index) {
         if (s == null) {
